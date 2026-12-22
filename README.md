@@ -146,6 +146,6 @@ Head-to-body sprite ratios, blush marks, palette conformance and frame rate are 
 scope. They need image analysis or a human, and a checker that pretends to decide them
 would produce confident wrong answers. A gap is better than a lie.
 
-## Licence
+## License
 
 MIT
