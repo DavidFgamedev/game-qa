@@ -9,9 +9,9 @@ Automated QA for generated browser games. Two halves, on purpose:
   static analysis genuinely cannot decide.
 
 ```bash
-npx game-qa static     # no install needed
-npx game-qa browser    # needs Playwright
-npx game-qa all
+npx github:DavidFgamedev/game-qa static    # nothing else to install
+npx -p github:DavidFgamedev/game-qa -p playwright game-qa browser
+npx -p github:DavidFgamedev/game-qa -p playwright game-qa all
 ```
 
 Exit `0` clean, `1` a blocker, `2` the tool could not run. The third code matters: a
